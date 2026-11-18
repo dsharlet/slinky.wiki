@@ -32,5 +32,5 @@ If you are using vcpkg to manage your dependencies, you can ignore the `apt` and
 Slinky integrates its Google Tests with CTest:
 
 ```console
-$ ctest --test-dir _build -j $(getconf _NPROCESSORS_ONLN)
+$ ctest --test-dir _build -j
 ```
